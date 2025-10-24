@@ -190,7 +190,6 @@ def process_motion(key_names, key_name_to_pkls, cfg):
     return all_data
         
 
-@hydra.main(version_base=None, config_path="../../phc/data/cfg", config_name="config")
 def main(cfg : DictConfig) -> None:
     if "amass_root" in cfg:
         amass_root = cfg.amass_root

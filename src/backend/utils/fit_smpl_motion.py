@@ -11,11 +11,7 @@ from smpl_sim.poselib.skeleton.skeleton3d import SkeletonTree, SkeletonMotion, S
 from scipy.spatial.transform import Rotation as sRot
 import numpy as np
 import torch
-from smpl_sim.smpllib.smpl_parser import (
-    SMPL_Parser,
-    SMPLH_Parser,
-    SMPLX_Parser, 
-)
+from smpl_sim.smpllib.smpl_parser import (SMPL_Parser, SMPLH_Parser, SMPLX_Parser, )
 
 import joblib
 import torch
